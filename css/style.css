@@ -196,7 +196,7 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
-  background: var(--pink-light);
+  background: linear-gradient(135deg, var(--pink-light), var(--purple-light));
 }
 
 .recipe-card .card-img-placeholder {
@@ -244,6 +244,23 @@ body {
 .tag-folic { background: #f3e5f5; color: #7b1fa2; }
 .tag-dha { background: #e0f7fa; color: #00838f; }
 .tag-fiber { background: #f1f8e9; color: #558b2f; }
+
+/* ==================== 欢迎区美食图 ==================== */
+.welcome-imgs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.welcome-food-img {
+  width: 90px;
+  height: 65px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.6);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
 
 /* ==================== 详情页面 ==================== */
 .detail-page {
@@ -445,25 +462,7 @@ body {
   margin-bottom: 8px;
 }
 
-.step-img {
-  width: 100%;
-  border-radius: var(--radius-sm);
-  max-height: 220px;
-  object-fit: cover;
-  display: block;
-  background: #f0f0f0;
-}
-
-.step-img-placeholder {
-  width: 100%;
-  height: 140px;
-  border-radius: var(--radius-sm);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 32px;
-  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
-}
+/* 步骤图已移除，保留步骤文字样式 */
 
 /* ==================== 注意事项 ==================== */
 .warning-box {

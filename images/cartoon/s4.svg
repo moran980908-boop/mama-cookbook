@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280">
+  <rect width="400" height="280" rx="20" fill="#FFE0B2"/>
+  <text x="166" y="149" font-size="18" opacity="0.6000000000000001">🌿</text><text x="255" y="222" font-size="19" opacity="0.7">🍃</text><text x="344" y="75" font-size="14" opacity="0.3">💖</text><text x="93" y="148" font-size="15" opacity="0.4">🌟</text>
+  <ellipse cx="200" cy="155" rx="105" ry="90" fill="none" stroke="#FFA726" stroke-width="2.5" opacity="0.5"/>
+  <text x="200" y="166" text-anchor="middle" font-size="68" opacity="0.85">🐔</text>
+  <text x="250" y="115" text-anchor="middle" font-size="28" opacity="0.6">🥖</text>
+  <text x="200" y="230" text-anchor="middle" font-size="18" opacity="0.5">⭐</text>
+  <rect x="60" y="245" width="280" height="28" rx="14" fill="rgba(255,255,255,0.7)"/>
+  <text x="200" y="264" text-anchor="middle" font-size="22" font-weight="700" fill="#555">山药乌鸡汤</text>
+</svg>
